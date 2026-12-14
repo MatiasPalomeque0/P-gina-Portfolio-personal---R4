@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-14T20:24:30.988Z",
+  "generado": "2026-12-14T20:54:42.678Z",
   "total": 47,
   "documentados": 47,
   "archivos": [
@@ -12,9 +12,9 @@
     },
     {
       "archivo": "src/biblioteca/supabase.ts",
-      "lineas": 46,
+      "lineas": 48,
       "documentado": true,
-      "embebido": false,
+      "embebido": true,
       "complementario": true
     },
     {
@@ -250,7 +250,7 @@
     },
     {
       "archivo": "pruebas/contratos-r4.test.mjs",
-      "lineas": 39,
+      "lineas": 45,
       "documentado": true,
       "embebido": false,
       "complementario": true
@@ -292,7 +292,7 @@
     },
     {
       "archivo": "database/migraciones/20261214_politicas_admin.sql",
-      "lineas": 12,
+      "lineas": 17,
       "documentado": true,
       "embebido": false,
       "complementario": true
