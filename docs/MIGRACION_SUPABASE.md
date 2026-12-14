@@ -14,16 +14,16 @@ La migración no fue ejecutada, no se modificó React, no se modificó Vercel, n
 ## Fuentes revisadas
 
 - `database/schema.sql`.
-- `src/data/portfolio.ts`.
+- `src/datos/datosPortfolio.ts`.
 - `src/App.tsx`.
-- `src/components/Habilidades.tsx`.
-- `src/components/Proyectos.tsx`.
-- `src/components/ProyectoCard.tsx`.
-- `src/components/Experiencia.tsx`.
-- `src/components/Logros.tsx`.
-- `src/components/Contacto.tsx`.
+- `src/componentes/Habilidades.tsx`.
+- `src/componentes/Proyectos.tsx`.
+- `src/componentes/ProyectoCard.tsx`.
+- `src/componentes/Experiencia.tsx`.
+- `src/componentes/Logros.tsx`.
+- `src/componentes/Contacto.tsx`.
 
-Actualmente `src/App.tsx` importa el contenido estático desde `src/data/portfolio.ts` y lo entrega mediante props. Esta etapa solamente prepara la carga SQL; no cambia todavía la fuente de datos de React.
+Actualmente `src/App.tsx` importa el contenido estático desde `src/datos/datosPortfolio.ts` y lo entrega mediante props. Esta etapa solamente prepara la carga SQL; no cambia todavía la fuente de datos de React.
 
 ## Cambios de esquema propuestos
 
@@ -99,7 +99,7 @@ Se migran los proyectos R1, R2 y R3 con:
 
 No se inventan ni se agregan fechas, imágenes, repositorios específicos, demos ni descripciones completas no presentes en el origen. Los campos faltantes quedan en `NULL`.
 
-El archivo `src/data/portfolio.ts` no se modifica. Para cambiar un proyecto a `finalizado` será necesario aportar y revisar evidencia real en una etapa posterior; esta migración no lo hace automáticamente.
+El archivo `src/datos/datosPortfolio.ts` no se modifica. Para cambiar un proyecto a `finalizado` será necesario aportar y revisar evidencia real en una etapa posterior; esta migración no lo hace automáticamente.
 
 ### Tecnologías: 11
 
@@ -123,7 +123,7 @@ Las tecnologías se insertan con `ON CONFLICT (nombre) DO NOTHING`. Si una tecno
 
 ### Habilidades: 18
 
-Se insertan las 18 habilidades existentes en `src/data/portfolio.ts`, con su categoría existente, `icono = NULL`, el orden de aparición del archivo fuente y `publicado = FALSE`.
+Se insertan las 18 habilidades existentes en `src/datos/datosPortfolio.ts`, con su categoría existente, `icono = NULL`, el orden de aparición del archivo fuente y `publicado = FALSE`.
 
 Las habilidades utilizan la restricción existente `UNIQUE (nombre)` mediante `ON CONFLICT (nombre) DO NOTHING`. Si una categoría existente no coincide, la migración se detiene.
 
@@ -260,3 +260,4 @@ La comprobación de acceso anónimo debe realizarse con una sesión o cliente an
 - Agregar URLs, imágenes, fechas o evidencias solamente si Matías las proporciona y autoriza.
 - Cambiar `publicado` a `TRUE` únicamente para registros completos y revisados.
 - Integrar Supabase en React en una etapa posterior.
+

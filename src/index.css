@@ -68,6 +68,7 @@ body {
     var(--bg);
   color: var(--text);
   transition: background-color 180ms ease, color 180ms ease;
+  overflow-x: hidden;
 }
 
 body,
@@ -75,6 +76,8 @@ button,
 a {
   font: inherit;
 }
+
+.data-source-note { margin: 0; padding: .65rem 1rem; text-align: center; color: var(--muted); background: var(--accent-wash); border-bottom: 1px solid var(--line); font-size: .9rem; }
 
 button,
 a {
@@ -238,7 +241,7 @@ button {
   border: 1px solid rgba(125, 211, 252, 0.08);
   border-radius: 50%;
   content: "";
-  /* El adorno no recibe clics ni gestos sobre los enlaces del Hero. */
+  /* El adorno no recibe clics ni gestos sobre los enlaces de Presentacion. */
   pointer-events: none;
   box-shadow: 0 0 0 4rem rgba(125, 211, 252, 0.018), 0 0 0 8rem rgba(125, 211, 252, 0.012);
 }
@@ -343,6 +346,31 @@ h1 {
   color: var(--text);
   border-color: var(--line-strong);
 }
+
+.button-danger { border: 1px solid #b94a48; color: #b94a48; background: transparent; }
+.button-danger:hover, .button-danger:focus-visible { background: #b94a48; color: #fff; }
+.admin-access { margin-left: .75rem; white-space: nowrap; }
+.admin-dialog { position: fixed; inset: 0; z-index: 20; width: min(720px, calc(100% - 2rem)); max-height: min(720px, calc(100% - 2rem)); overflow: auto; margin: auto; padding: 0; border: 1px solid var(--line); border-radius: 1rem; background: var(--surface); color: var(--text); box-shadow: 0 1.5rem 4rem #0006; }
+.admin-dialog::backdrop { background: #08140f99; }
+.admin-panel { padding: 1.5rem; }
+.admin-panel-header, .admin-toolbar, .admin-list li { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.admin-toolbar { flex-wrap: wrap; margin: 1rem 0; }
+.admin-editor { display: grid; grid-template-columns: 1fr 2fr auto; align-items: end; gap: .75rem; margin-bottom: 1rem; }
+.admin-editor label { display: grid; gap: .35rem; }
+.admin-editor input, .admin-editor textarea { min-height: 2.5rem; padding: .5rem .7rem; border: 1px solid var(--line); border-radius: .5rem; background: var(--bg); color: var(--text); }
+.admin-editor textarea { min-height: 4rem; resize: vertical; }
+.admin-toolbar label { display: grid; gap: .35rem; flex: 1; min-width: 10rem; }
+.admin-toolbar input, .admin-toolbar select { min-height: 2.5rem; padding: .5rem .7rem; border: 1px solid var(--line); border-radius: .5rem; background: var(--bg); color: var(--text); }
+.admin-list { display: grid; gap: .6rem; padding: 0; list-style: none; max-height: 18rem; overflow: auto; }
+.admin-list li { padding: .75rem; border: 1px solid var(--line); border-radius: .6rem; }
+.admin-demo-warning { padding: 1rem; border: 1px solid var(--line); border-radius: .7rem; background: var(--bg); }
+.admin-confirm { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; margin-top: 1rem; padding: .8rem; border: 1px solid #b94a48; border-radius: .6rem; }
+.admin-confirm p { flex: 1 1 100%; margin: 0; }
+.admin-remote-login { display: grid; gap: .6rem; margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+.admin-remote-login label { display: grid; gap: .3rem; }
+.admin-remote-login input { min-height: 2.4rem; padding: .5rem; border: 1px solid var(--line); border-radius: .5rem; background: var(--surface); color: var(--text); }
+@media (max-width: 1100px) { .nav-shell { flex-wrap: wrap; padding-block: .75rem; } .admin-access { margin-left: auto; } }
+@media (max-width: 760px) { .admin-access { margin: .75rem 0 0; width: 100%; } .admin-dialog { width: calc(100% - 1rem); } .admin-panel-header { align-items: flex-start; } .admin-editor { grid-template-columns: 1fr; } }
 
 .button-secondary:hover,
 .button-secondary:focus-visible {

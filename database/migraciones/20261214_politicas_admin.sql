@@ -1,0 +1,11 @@
+-- Borrador local no ejecutado. Requiere adaptar nombres de tablas y una función
+-- de autorización según el esquema real antes de aplicarse en Supabase.
+-- Nunca incluir service_role ni ejecutar este archivo desde el navegador.
+
+-- Ejemplo de principio RLS:
+-- alter table public.proyectos enable row level security;
+-- create policy "contenido publico de lectura" on public.proyectos
+--   for select using (publicado = true);
+-- create policy "solo administradores escriben" on public.proyectos
+--   for all using ((auth.jwt() ->> 'role') = 'admin')
+--   with check ((auth.jwt() ->> 'role') = 'admin');

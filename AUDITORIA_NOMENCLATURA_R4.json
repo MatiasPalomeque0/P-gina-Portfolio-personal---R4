@@ -1,0 +1,329 @@
+{
+  "generado": "2026-12-14T06:46:27.091Z",
+  "total": 46,
+  "documentados": 46,
+  "archivos": [
+    {
+      "archivo": "src/Aplicacion.tsx",
+      "lineas": 103,
+      "documentado": true,
+      "embebido": true,
+      "complementario": true
+    },
+    {
+      "archivo": "src/biblioteca/supabase.ts",
+      "lineas": 46,
+      "documentado": true,
+      "embebido": false,
+      "complementario": true
+    },
+    {
+      "archivo": "src/componentes/BarraNavegacion.tsx",
+      "lineas": 87,
+      "documentado": true,
+      "embebido": true,
+      "complementario": true
+    },
+    {
+      "archivo": "src/componentes/Contacto.tsx",
+      "lineas": 65,
+      "documentado": true,
+      "embebido": false,
+      "complementario": true
+    },
+    {
+      "archivo": "src/componentes/ControlesFlotantes.tsx",
+      "lineas": 90,
+      "documentado": true,
+      "embebido": true,
+      "complementario": true
+    },
+    {
+      "archivo": "src/componentes/Educacion.tsx",
+      "lineas": 53,
+      "documentado": true,
+      "embebido": false,
+      "complementario": true
+    },
+    {
+      "archivo": "src/componentes/EncabezadoSeccion.tsx",
+      "lineas": 31,
+      "documentado": true,
+      "embebido": false,
+      "complementario": true
+    },
+    {
+      "archivo": "src/componentes/EstadoRemoto.tsx",
+      "lineas": 67,
+      "documentado": true,
+      "embebido": false,
+      "complementario": true
+    },
+    {
+      "archivo": "src/componentes/EstadoVacio.tsx",
+      "lineas": 33,
+      "documentado": true,
+      "embebido": false,
+      "complementario": true
+    },
+    {
+      "archivo": "src/componentes/Experiencia.tsx",
+      "lineas": 64,
+      "documentado": true,
+      "embebido": false,
+      "complementario": true
+    },
+    {
+      "archivo": "src/componentes/Habilidades.tsx",
+      "lineas": 84,
+      "documentado": true,
+      "embebido": true,
+      "complementario": true
+    },
+    {
+      "archivo": "src/componentes/Logros.tsx",
+      "lineas": 64,
+      "documentado": true,
+      "embebido": false,
+      "complementario": true
+    },
+    {
+      "archivo": "src/componentes/PanelAdministracion.tsx",
+      "lineas": 99,
+      "documentado": true,
+      "embebido": true,
+      "complementario": true
+    },
+    {
+      "archivo": "src/componentes/PiePagina.tsx",
+      "lineas": 34,
+      "documentado": true,
+      "embebido": false,
+      "complementario": true
+    },
+    {
+      "archivo": "src/componentes/Presentacion.tsx",
+      "lineas": 61,
+      "documentado": true,
+      "embebido": false,
+      "complementario": true
+    },
+    {
+      "archivo": "src/componentes/ProyectoCard.tsx",
+      "lineas": 51,
+      "documentado": true,
+      "embebido": false,
+      "complementario": true
+    },
+    {
+      "archivo": "src/componentes/Proyectos.tsx",
+      "lineas": 62,
+      "documentado": true,
+      "embebido": false,
+      "complementario": true
+    },
+    {
+      "archivo": "src/componentes/RevelarSeccion.tsx",
+      "lineas": 32,
+      "documentado": true,
+      "embebido": false,
+      "complementario": true
+    },
+    {
+      "archivo": "src/componentes/SobreMi.tsx",
+      "lineas": 61,
+      "documentado": true,
+      "embebido": false,
+      "complementario": true
+    },
+    {
+      "archivo": "src/componentes/TarjetaCategoriaHabilidad.tsx",
+      "lineas": 111,
+      "documentado": true,
+      "embebido": false,
+      "complementario": true
+    },
+    {
+      "archivo": "src/datos/datosPortfolio.ts",
+      "lineas": 130,
+      "documentado": true,
+      "embebido": false,
+      "complementario": true
+    },
+    {
+      "archivo": "src/hooks/useDatosPortfolio.ts",
+      "lineas": 87,
+      "documentado": true,
+      "embebido": false,
+      "complementario": true
+    },
+    {
+      "archivo": "src/hooks/useRevelado.ts",
+      "lineas": 49,
+      "documentado": true,
+      "embebido": false,
+      "complementario": true
+    },
+    {
+      "archivo": "src/hooks/useSeccionActiva.ts",
+      "lineas": 49,
+      "documentado": true,
+      "embebido": false,
+      "complementario": true
+    },
+    {
+      "archivo": "src/index.css",
+      "lineas": 1443,
+      "documentado": true,
+      "embebido": false,
+      "complementario": true
+    },
+    {
+      "archivo": "src/principal.tsx",
+      "lineas": 25,
+      "documentado": true,
+      "embebido": false,
+      "complementario": true
+    },
+    {
+      "archivo": "src/servicios/autenticacionSupabase.ts",
+      "lineas": 41,
+      "documentado": true,
+      "embebido": true,
+      "complementario": true
+    },
+    {
+      "archivo": "src/servicios/persistenciaPortfolio.ts",
+      "lineas": 53,
+      "documentado": true,
+      "embebido": true,
+      "complementario": true
+    },
+    {
+      "archivo": "src/servicios/repositorioSupabase.ts",
+      "lineas": 47,
+      "documentado": true,
+      "embebido": true,
+      "complementario": true
+    },
+    {
+      "archivo": "src/servicios/servicioPortfolio.ts",
+      "lineas": 86,
+      "documentado": true,
+      "embebido": false,
+      "complementario": true
+    },
+    {
+      "archivo": "src/tipos/database.ts",
+      "lineas": 114,
+      "documentado": true,
+      "embebido": false,
+      "complementario": true
+    },
+    {
+      "archivo": "src/tipos/portfolio.ts",
+      "lineas": 75,
+      "documentado": true,
+      "embebido": true,
+      "complementario": true
+    },
+    {
+      "archivo": "src/utilidades/validarUrlSegura.ts",
+      "lineas": 24,
+      "documentado": true,
+      "embebido": true,
+      "complementario": true
+    },
+    {
+      "archivo": "src/vite-env.d.ts",
+      "lineas": 25,
+      "documentado": true,
+      "embebido": true,
+      "complementario": true
+    },
+    {
+      "archivo": "pruebas/contratos-r4.test.mjs",
+      "lineas": 34,
+      "documentado": true,
+      "embebido": false,
+      "complementario": true
+    },
+    {
+      "archivo": "pruebas/e2e/accesibilidad.spec.ts",
+      "lineas": 9,
+      "documentado": true,
+      "embebido": false,
+      "complementario": true
+    },
+    {
+      "archivo": "pruebas/e2e/portfolio.spec.ts",
+      "lineas": 37,
+      "documentado": true,
+      "embebido": false,
+      "complementario": true
+    },
+    {
+      "archivo": "pruebas/validarUrlSegura.test.ts",
+      "lineas": 16,
+      "documentado": true,
+      "embebido": false,
+      "complementario": true
+    },
+    {
+      "archivo": "herramientas/auditar-r4.mjs",
+      "lineas": 31,
+      "documentado": true,
+      "embebido": true,
+      "complementario": true
+    },
+    {
+      "archivo": "herramientas/medir-r4.mjs",
+      "lineas": 27,
+      "documentado": true,
+      "embebido": true,
+      "complementario": true
+    },
+    {
+      "archivo": "database/migraciones/20261214_politicas_admin.sql",
+      "lineas": 12,
+      "documentado": true,
+      "embebido": false,
+      "complementario": true
+    },
+    {
+      "archivo": "database/migrate_portfolio.sql",
+      "lineas": 432,
+      "documentado": true,
+      "embebido": false,
+      "complementario": true
+    },
+    {
+      "archivo": "database/migrations/001_identificadores_y_periodos.sql",
+      "lineas": 103,
+      "documentado": true,
+      "embebido": false,
+      "complementario": true
+    },
+    {
+      "archivo": "database/schema.sql",
+      "lineas": 186,
+      "documentado": true,
+      "embebido": false,
+      "complementario": true
+    },
+    {
+      "archivo": "vitest.config.ts",
+      "lineas": 8,
+      "documentado": true,
+      "embebido": true,
+      "complementario": true
+    },
+    {
+      "archivo": "playwright.config.ts",
+      "lineas": 16,
+      "documentado": true,
+      "embebido": false,
+      "complementario": true
+    }
+  ]
+}

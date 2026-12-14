@@ -1,5 +1,11 @@
 node_modules/
 dist/
+test-results/
+pruebas/e2e-resultados.json
+evidencias-r4/
+*.log
+logs/
+backups/
 .vite/
 .env
 .env.*

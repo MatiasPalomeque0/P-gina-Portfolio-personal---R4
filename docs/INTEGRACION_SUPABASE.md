@@ -2,13 +2,13 @@
 
 ## Estado
 
-La integración local está activa. React consulta Supabase mediante `@supabase/supabase-js` y conserva `src/data/portfolio.ts` para los datos estáticos y como respaldo de referencia durante esta etapa. Las exportaciones dinámicas de ese archivo ya no se utilizan para renderizar proyectos, habilidades, experiencias ni logros.
+La integración local está activa. React consulta Supabase mediante `@supabase/supabase-js` y conserva `src/datos/datosPortfolio.ts` para los datos estáticos y como respaldo de referencia durante esta etapa. Las exportaciones dinámicas de ese archivo ya no se utilizan para renderizar proyectos, habilidades, experiencias ni logros.
 
 No se modificaron tablas, políticas RLS, Vercel, el dominio ni se ejecutaron escrituras sobre la base de datos.
 
 ## Cliente y variables
 
-El cliente tipado está en `src/lib/supabase.ts` y utiliza exclusivamente:
+El cliente tipado está en `src/biblioteca/supabase.ts` y utiliza exclusivamente:
 
 - `VITE_SUPABASE_URL`.
 - `VITE_SUPABASE_PUBLISHABLE_KEY`.
@@ -26,7 +26,7 @@ VITE_SUPABASE_PUBLISHABLE_KEY=CLAVE_PUBLISHABLE
 
 ## Consultas
 
-Las funciones están en `src/services/portfolioService.ts`:
+Las funciones están en `src/servicios/servicioPortfolio.ts`:
 
 ### Proyectos y tecnologías
 
@@ -108,3 +108,4 @@ npm run dev
 ```
 
 Después de modificar `.env.local`, reiniciar Vite para que vuelva a leer las variables.
+
