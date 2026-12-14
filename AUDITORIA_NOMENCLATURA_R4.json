@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-14T21:13:55.844Z",
+  "generado": "2026-12-14T22:06:03.887Z",
   "total": 48,
   "documentados": 48,
   "archivos": [
@@ -89,7 +89,7 @@
     },
     {
       "archivo": "src/componentes/PanelAdministracion.tsx",
-      "lineas": 96,
+      "lineas": 99,
       "documentado": true,
       "embebido": true,
       "complementario": true
