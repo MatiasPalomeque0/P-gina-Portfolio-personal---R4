@@ -65,7 +65,7 @@ export function BarraNavegacion({ activeSection, onAdmin }: BarraNavegacionProps
             </a>
           ))}
         </nav>
-        {onAdmin && <button className="admin-access button button-secondary" type="button" onClick={onAdmin}>Administración demo</button>}
+        {onAdmin && <button className="admin-access button button-secondary" type="button" onClick={onAdmin}>Administración</button>}
       </div>
     </header>
   )

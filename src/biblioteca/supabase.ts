@@ -18,8 +18,8 @@ if (supabaseConfigured && supabaseUrl && supabasePublishableKey) {
     new URL(supabaseUrl)
     clienteSupabase = createClient<Database>(supabaseUrl, supabasePublishableKey, {
       auth: {
-        persistSession: false,
-        autoRefreshToken: false,
+        persistSession: true,
+        autoRefreshToken: true,
         detectSessionInUrl: false,
       },
     })

@@ -1,11 +1,16 @@
--- Borrador local no ejecutado. Requiere adaptar nombres de tablas y una función
--- de autorización según el esquema real antes de aplicarse en Supabase.
--- Nunca incluir service_role ni ejecutar este archivo desde el navegador.
-
--- Ejemplo de principio RLS:
--- alter table public.proyectos enable row level security;
--- create policy "contenido publico de lectura" on public.proyectos
---   for select using (publicado = true);
--- create policy "solo administradores escriben" on public.proyectos
---   for all using ((auth.jwt() ->> 'role') = 'admin')
---   with check ((auth.jwt() ->> 'role') = 'admin');
+-- Documentación de la migración remota aplicada: permisos_administrador_portfolio_r4.
+-- Este archivo es una referencia y NO debe ejecutarse nuevamente contra Supabase.
+-- No contiene credenciales ni utiliza service_role.
+--
+-- Autorización efectiva comprobada:
+--   auth.uid() = '06164c9e-427a-4a8d-b06e-c2d2f4460f93'::uuid
+--   políticas: administrador_r4
+--   tablas protegidas: proyectos, tecnologias, proyecto_tecnologia,
+--                      habilidades, experiencias y logros
+--   lectura pública: únicamente filas con publicado = true cuando la tabla
+--                    dispone de esa columna
+--   escrituras: solo el UUID anterior, mediante RLS.
+--
+-- La migración fue aplicada en Supabase por fuera de este repositorio. Las
+-- comprobaciones de lectura, escritura anónima y ABM administrativo se
+-- documentan en AUDITORIA_MEJORA_R4_MATIAS_2026-12-14.md.

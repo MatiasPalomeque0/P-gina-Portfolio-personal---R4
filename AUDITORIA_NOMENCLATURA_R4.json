@@ -1,7 +1,7 @@
 {
-  "generado": "2026-12-14T06:46:27.091Z",
-  "total": 46,
-  "documentados": 46,
+  "generado": "2026-12-14T20:24:30.988Z",
+  "total": 47,
+  "documentados": 47,
   "archivos": [
     {
       "archivo": "src/Aplicacion.tsx",
@@ -89,7 +89,7 @@
     },
     {
       "archivo": "src/componentes/PanelAdministracion.tsx",
-      "lineas": 99,
+      "lineas": 96,
       "documentado": true,
       "embebido": true,
       "complementario": true
@@ -173,7 +173,7 @@
     },
     {
       "archivo": "src/index.css",
-      "lineas": 1443,
+      "lineas": 1445,
       "documentado": true,
       "embebido": false,
       "complementario": true
@@ -186,8 +186,15 @@
       "complementario": true
     },
     {
+      "archivo": "src/servicios/administracionSupabase.ts",
+      "lineas": 78,
+      "documentado": true,
+      "embebido": true,
+      "complementario": true
+    },
+    {
       "archivo": "src/servicios/autenticacionSupabase.ts",
-      "lineas": 41,
+      "lineas": 55,
       "documentado": true,
       "embebido": true,
       "complementario": true
@@ -243,7 +250,7 @@
     },
     {
       "archivo": "pruebas/contratos-r4.test.mjs",
-      "lineas": 34,
+      "lineas": 39,
       "documentado": true,
       "embebido": false,
       "complementario": true

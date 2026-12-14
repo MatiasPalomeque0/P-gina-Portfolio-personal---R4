@@ -32,6 +32,7 @@ Este índice documenta cada archivo propio de `src`. Las convenciones `index.css
 | `hooks/useRevelado.ts` | Observa visibilidad para animaciones progresivas. |
 | `hooks/useSeccionActiva.ts` | Determina la sección visible para la navegación. |
 | `servicios/autenticacionSupabase.ts` | Adaptador Auth; no contiene secretos ni ejecuta migraciones. |
+| `servicios/administracionSupabase.ts` | ABM remoto autenticado y relaciones proyecto-tecnología; RLS decide la autorización. |
 | `servicios/persistenciaPortfolio.ts` | Lectura/escritura tolerante a fallos y marca cambios locales. |
 | `servicios/servicioPortfolio.ts` | Orquesta cache, timeout, fallback y protección contra sobrescritura local. |
 | `servicios/repositorioSupabase.ts` | Encapsula consultas y mapeos de las colecciones públicas remotas. |
