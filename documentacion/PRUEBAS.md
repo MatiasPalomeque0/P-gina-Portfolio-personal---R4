@@ -1,3 +1,3 @@
 # Pruebas
 
-Verificaciones ejecutadas en esta iteración: `npm run lint`, `npm run build` y renderizado headless contra `http://localhost:5211/`. No existe una suite declarada previamente; por eso no se presenta una cobertura artificial. La captura de evidencia queda en la carpeta de logs de LANZADORES TRABAJOS.
+Las pruebas de contrato cubren timeout y fallback, persistencia tolerante a almacenamiento corrupto, URLs seguras, ausencia de credenciales de servidor, compatibilidad de claves públicas y suscripción Realtime con limpieza del canal. Las suites E2E, accesibilidad y responsive se ejecutan mediante Chromium headless y no utilizan el perfil personal.

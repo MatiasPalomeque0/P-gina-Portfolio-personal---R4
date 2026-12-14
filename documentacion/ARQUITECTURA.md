@@ -9,4 +9,8 @@ flowchart LR
   HookDatos --> Servicio
   Servicio --> Supabase
   Servicio --> LocalStorage
+  HookDatos --> Realtime
+  Realtime --> Supabase
 ```
+
+`useDatosPortfolio` también registra una suscripción Realtime de solo invalidación. Cada evento provoca una consulta pública nueva, en lugar de confiar en el payload, para conservar RLS y el filtro de contenido publicado.

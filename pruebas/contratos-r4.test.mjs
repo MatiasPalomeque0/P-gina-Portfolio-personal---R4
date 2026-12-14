@@ -7,6 +7,8 @@ const servicio = await readFile(new URL('../src/servicios/servicioPortfolio.ts',
 const persistencia = await readFile(new URL('../src/servicios/persistenciaPortfolio.ts', import.meta.url), 'utf8')
 const validador = await readFile(new URL('../src/utilidades/validarUrlSegura.ts', import.meta.url), 'utf8')
 const autenticacion = await readFile(new URL('../src/servicios/autenticacionSupabase.ts', import.meta.url), 'utf8')
+const repositorio = await readFile(new URL('../src/servicios/repositorioSupabase.ts', import.meta.url), 'utf8')
+const hookDatos = await readFile(new URL('../src/hooks/useDatosPortfolio.ts', import.meta.url), 'utf8')
 
 test('el servicio define timeout y fallback local', () => {
   assert.match(servicio, /TIEMPO_MAXIMO_MS/)
@@ -41,4 +43,15 @@ test('el cliente acepta el nombre histórico de clave pública de Vercel', async
 test('la autorización de cliente coincide con el usuario protegido por RLS', () => {
   assert.match(autenticacion, /06164c9e-427a-4a8d-b06e-c2d2f4460f93/)
   assert.doesNotMatch(autenticacion, /app_metadata.*role|app_metadata.*rol/)
+})
+
+test('la sincronización Realtime invalida mediante lectura protegida y limpia el canal', () => {
+  assert.match(repositorio, /suscribirCambiosPortfolio/)
+  assert.match(repositorio, /postgres_changes/)
+  assert.match(repositorio, /removeChannel\(canal\)/)
+  for (const tabla of ['proyectos', 'tecnologias', 'proyecto_tecnologia', 'habilidades', 'experiencias', 'logros']) {
+    assert.match(repositorio, new RegExp(tabla))
+  }
+  assert.match(hookDatos, /suscribirCambiosPortfolio/)
+  assert.match(hookDatos, /load\(true\)/)
 })

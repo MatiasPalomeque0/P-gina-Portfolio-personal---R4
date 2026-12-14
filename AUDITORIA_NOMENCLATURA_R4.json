@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-14T20:54:42.678Z",
+  "generado": "2026-12-14T21:06:36.875Z",
   "total": 47,
   "documentados": 47,
   "archivos": [
@@ -152,7 +152,7 @@
     },
     {
       "archivo": "src/hooks/useDatosPortfolio.ts",
-      "lineas": 87,
+      "lineas": 93,
       "documentado": true,
       "embebido": false,
       "complementario": true
@@ -208,7 +208,7 @@
     },
     {
       "archivo": "src/servicios/repositorioSupabase.ts",
-      "lineas": 47,
+      "lineas": 75,
       "documentado": true,
       "embebido": true,
       "complementario": true
@@ -250,7 +250,7 @@
     },
     {
       "archivo": "pruebas/contratos-r4.test.mjs",
-      "lineas": 45,
+      "lineas": 58,
       "documentado": true,
       "embebido": false,
       "complementario": true

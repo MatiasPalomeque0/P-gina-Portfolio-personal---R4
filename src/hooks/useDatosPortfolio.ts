@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { fetchPortfolioData, getUltimaFuente, obtenerContenidoInicial, type PortfolioData } from '../servicios/servicioPortfolio'
+import { suscribirCambiosPortfolio } from '../servicios/repositorioSupabase'
 
 export type RemoteStatus = 'loading' | 'success' | 'error'
 
@@ -62,6 +63,11 @@ export function useDatosPortfolio() {
       window.clearTimeout(timer)
       requestId.current += 1
     }
+  }, [load])
+
+  useEffect(() => {
+    const cancelar = suscribirCambiosPortfolio(() => { void load(true) })
+    return cancelar
   }, [load])
 
   return {

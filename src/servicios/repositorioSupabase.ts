@@ -20,6 +20,34 @@ function estadoProyecto(estado: ProyectoFila['estado']): Project['status'] {
 function tecnologiaDe(relacion: RelacionTecnologia) { return Array.isArray(relacion.tecnologias) ? relacion.tecnologias[0] ?? null : relacion.tecnologias }
 function exigirCliente() { if (!supabase) throw new Error('Supabase no está configurado.'); return supabase }
 
+/**
+ * Suscribe cambios de las tablas públicas sin usar el payload del evento.
+ * Cada evento solo invalida la caché; la nueva lectura vuelve a pasar por
+ * RLS y por el filtro `publicado = true`, evitando exponer borradores.
+ */
+export function suscribirCambiosPortfolio(onChange: () => void): () => void {
+  const cliente = supabase
+  if (!cliente) return () => undefined
+  const canal = cliente.channel('portfolio-publico-r4')
+  let temporizador: ReturnType<typeof setTimeout> | undefined
+  const notificarCambio = () => {
+    if (temporizador) clearTimeout(temporizador)
+    temporizador = setTimeout(() => {
+      temporizador = undefined
+      onChange()
+    }, 100)
+  }
+  const tablas = ['proyectos', 'tecnologias', 'proyecto_tecnologia', 'habilidades', 'experiencias', 'logros'] as const
+  tablas.forEach((table) => {
+    canal.on('postgres_changes', { event: '*', schema: 'public', table }, notificarCambio)
+  })
+  canal.subscribe()
+  return () => {
+    if (temporizador) clearTimeout(temporizador)
+    void cliente.removeChannel(canal)
+  }
+}
+
 export async function obtenerProyectos(): Promise<Project[]> {
   const cliente = exigirCliente()
   const { data, error } = await cliente.from('proyectos').select('id_proyecto,codigo,titulo,descripcion_corta,imagen_url,repositorio_url,demo_url,fecha,estado,destacado,orden_visualizacion,proyecto_tecnologia (id_tecnologia,tecnologias (id_tecnologia,nombre,categoria,icono))').eq('publicado', true).order('orden_visualizacion').order('id_proyecto')
