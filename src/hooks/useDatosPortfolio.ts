@@ -2,6 +2,8 @@ import { useCallback, useEffect, useRef, useState } from 'react'
 import { fetchPortfolioData, getUltimaFuente, obtenerContenidoInicial, type PortfolioData } from '../servicios/servicioPortfolio'
 import { suscribirCambiosPortfolio } from '../servicios/repositorioSupabase'
 
+const INTERVALO_REVALIDACION_MS = 60_000
+
 export type RemoteStatus = 'loading' | 'success' | 'error'
 
 interface PortfolioState {
@@ -67,7 +69,11 @@ export function useDatosPortfolio() {
 
   useEffect(() => {
     const cancelar = suscribirCambiosPortfolio(() => { void load(true) })
-    return cancelar
+    const intervalo = window.setInterval(() => { void load(true) }, INTERVALO_REVALIDACION_MS)
+    return () => {
+      window.clearInterval(intervalo)
+      cancelar()
+    }
   }, [load])
 
   return {

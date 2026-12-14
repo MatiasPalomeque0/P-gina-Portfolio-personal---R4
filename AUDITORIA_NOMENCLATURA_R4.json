@@ -1,7 +1,7 @@
 {
-  "generado": "2026-12-14T21:06:36.875Z",
-  "total": 47,
-  "documentados": 47,
+  "generado": "2026-12-14T21:13:55.844Z",
+  "total": 48,
+  "documentados": 48,
   "archivos": [
     {
       "archivo": "src/Aplicacion.tsx",
@@ -152,7 +152,7 @@
     },
     {
       "archivo": "src/hooks/useDatosPortfolio.ts",
-      "lineas": 93,
+      "lineas": 99,
       "documentado": true,
       "embebido": false,
       "complementario": true
@@ -268,6 +268,13 @@
       "documentado": true,
       "embebido": false,
       "complementario": true
+    },
+    {
+      "archivo": "pruebas/e2e/realtime.spec.ts",
+      "lineas": 34,
+      "documentado": true,
+      "embebido": true,
+      "complementario": false
     },
     {
       "archivo": "pruebas/validarUrlSegura.test.ts",
